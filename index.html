@@ -35,6 +35,12 @@
                     <i class="fas fa-compress-arrows-alt"></i>
                 </button>
 
+                <!-- Selector de 2 playlists -->
+                <div class="playlist-tabs">
+                    <button type="button" class="playlist-tab active" data-playlist="synthwave">Synthwave</button>
+                    <button type="button" class="playlist-tab" data-playlist="retro">Retro Games</button>
+                </div>
+
                 <div class="cyber-visualizer">
                     <div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div>
                     <div class="v-bar peak"></div><div class="v-bar"></div><div class="v-bar"></div>
@@ -48,31 +54,45 @@
             </div>
 
             <div class="cyber-deck-controls">
+                <!-- Barra de progreso / tracking exacto -->
+                <div class="track-progress-wrap">
+                    <input type="range" id="progressBar" min="0" max="100" value="0" step="0.1" aria-label="Progreso de la canción">
+                    <div class="track-times">
+                        <span id="currentTime">0:00</span>
+                        <span id="totalDuration">0:00</span>
+                    </div>
+                </div>
+
                 <div class="secondary-controls-row">
+                    <a id="downloadMp3Btn" class="deck-btn dl-btn" href="#" download title="Descargar MP3">MP3</a>
+                    <a id="downloadFlacBtn" class="deck-btn dl-btn" href="#" download title="Descargar FLAC">FLAC</a>
                     <button id="loopBtn" class="deck-btn small-btn" title="Bucle">
                         <i class="fas fa-redo"></i>
                     </button>
                 </div>
 
                 <div class="main-controls-row">
-                    <button id="prevBtn" class="deck-btn side-btn">
+                    <button id="prevBtn" class="deck-btn side-btn" aria-label="Anterior">
                         <i class="fas fa-step-backward"></i>
                     </button>
                     
-                    <button id="playPauseBtn" class="deck-btn hero-btn play-pause">
+                    <button id="playPauseBtn" class="deck-btn hero-btn play-pause" aria-label="Reproducir o pausar">
                         <i class="fas fa-play"></i>
                     </button>
                     
-                    <button id="nextBtn" class="deck-btn side-btn">
+                    <button id="nextBtn" class="deck-btn side-btn" aria-label="Siguiente">
                         <i class="fas fa-step-forward"></i>
                     </button>
                 </div>
+
+                <!-- Lista de canciones de la playlist activa -->
+                <ul id="playlistList" class="playlist-list"></ul>
             </div>
 
             <div class="cyber-volume-rack">
                 <i class="fas fa-volume-down icon-low"></i>
                 <div class="neon-slider-wrapper">
-                    <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.5">
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.5" aria-label="Volumen">
                 </div>
                 <i class="fas fa-volume-up icon-high"></i>
             </div>
