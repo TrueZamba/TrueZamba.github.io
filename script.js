@@ -29,9 +29,9 @@ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLower
 const playlists = {
   synthwave: [
     {
-      title: '01. Ionov - Purple Night.flac',
-      artist: 'HOME',
-      mp3: 'audio/synthwave/resonance.mp3',
+      title: 'Purple Night',
+      artist: 'Ionov',
+      mp3: '', // déjalo vacío si aún no tienes el mp3
       flac: 'audio/synthwave/01. Ionov - Purple Night.flac'
     }
   ],
@@ -86,7 +86,7 @@ function renderPlaylist() {
 function loadTrack() {
   const track = playlists[activePlaylist][current];
   // Reproduce FLAC si el navegador lo soporta y existe, si no usa MP3
-  audio.src = track.mp3;
+  audio.src = track.flac || track.mp3;
   if ($('#trackTitle')) $('#trackTitle').textContent = track.title;
   if ($('.track-artist')) $('.track-artist').textContent = track.artist;
 
