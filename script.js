@@ -29,16 +29,10 @@ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLower
 const playlists = {
   synthwave: [
     {
-      title: 'Nightcall',
-      artist: 'Kavinsky',
-      mp3: 'audio/synthwave/nightcall.mp3',
-      flac: 'audio/synthwave/nightcall.flac'
-    },
-    {
-      title: 'Resonance',
+      title: '01. Ionov - Purple Night.flac',
       artist: 'HOME',
       mp3: 'audio/synthwave/resonance.mp3',
-      flac: 'audio/synthwave/resonance.flac'
+      flac: 'audio/synthwave/01. Ionov - Purple Night.flac'
     }
   ],
   retro: [
