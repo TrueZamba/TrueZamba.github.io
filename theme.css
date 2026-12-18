@@ -46,3 +46,74 @@ header{background:#0b1020;box-shadow:none;border-bottom:1px solid #28334a}
 .empty-results{padding:24px;text-align:center;color:#c3d4e6}
 [hidden],.card[hidden],.hero-stats[hidden]{display:none!important}
 @media(max-width:650px){.catalog-tools,.portal-toolbar{justify-content:flex-start}.portal-toolbar input{flex:1 1 100%}}
+/* Reproductor: 2 playlists, tracking exacto y descarga MP3/FLAC */
+.playlist-tabs {
+    display: flex;
+    gap: 6px;
+    margin: 22px 0 10px;
+}
+.playlist-tab {
+    flex: 1;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(85, 215, 236, 0.35);
+    background: rgba(255, 255, 255, 0.05);
+    color: #cfe7f5;
+    font: 600 0.7rem system-ui, sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+.playlist-tab.active,
+.playlist-tab:hover {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #101421;
+}
+.track-progress-wrap {
+    margin-bottom: 10px;
+}
+.track-times {
+    display: flex;
+    justify-content: space-between;
+    font: 500 0.7rem system-ui, sans-serif;
+    color: #9fbbd3;
+    margin-top: 4px;
+}
+.secondary-controls-row {
+    gap: 6px;
+    align-items: center;
+}
+.dl-btn {
+    width: auto;
+    height: 28px;
+    padding: 0 9px;
+    border-radius: 99px;
+    font: 700 0.65rem system-ui, sans-serif;
+    text-decoration: none;
+}
+.playlist-list {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 6px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    max-height: 115px;
+    overflow-y: auto;
+}
+.playlist-list li {
+    padding: 6px 8px;
+    border-radius: 6px;
+    font: 500 0.72rem system-ui, sans-serif;
+    color: #c8d6e9;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.playlist-list li:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+.playlist-list li.playing {
+    background: rgba(85, 215, 236, 0.14);
+    color: var(--secondary-color);
+    font-weight: 700;
+}
