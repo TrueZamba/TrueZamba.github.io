@@ -28,12 +28,12 @@ for(const card of $$('#emulatorsGrid .emulator-card')){const actions=$('.card-ac
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch()}if(e.key==='Escape'){closeSearch();closeModal();closeMenu()}});
 const playlists = {
   synthwave: [
-    {
-      title: 'Purple Night',
-      artist: 'Ionov',
-      mp3: '', // déjalo vacío si aún no tienes el mp3
-      flac: 'audio/synthwave/01. Ionov - Purple Night.flac'
-    }
+{
+  title: 'Purple Night',
+  artist: 'Ionov',
+  mp3: '',
+  flac: 'audio/synthwave/01. Ionov - Purple Night.flac'
+}
   ],
   retro: [
     {
